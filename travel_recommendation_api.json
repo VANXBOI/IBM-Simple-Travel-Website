@@ -1,0 +1,53 @@
+{
+    "beaches": [
+        {
+            "name": "Maldivian Paradise Beach",
+            "description": "Crystal clear turquoise waters meeting pristine white sand beaches. Perfect for snorkeling and experiencing marine life.",
+            "imageUrl": "https://picsum.photos/seed/beach1/400/300"
+        },
+        {
+            "name": "Goa, India",
+            "description": "Pristine beaches with golden sands and calm waters, ideal for meditation and family excursions.",
+            "imageUrl": "https://picsum.photos/seed/beach2/400/300"
+        },
+        {
+            "name": "Balinese Beach",
+            "description": "Stunning tropical beach with pristine sand and vibrant coral reefs.",
+            "imageUrl": "https://picsum.photos/seed/beach3/400/300"
+        }
+    ],
+    "temples": [
+        {
+            "name": "Bali's Tanah Lot Temple",
+            "description": "Iconic temple perched on cliff edge during sunset, offering spectacular views of the Indian Ocean.",
+            "imageUrl": "https://picsum.photos/seed/temple1/400/300"
+        },
+        {
+            "name": "Angkor Wat, Cambodia",
+            "description": "Magnificent temple complex showcasing intricate architecture and ancient religious significance.",
+            "imageUrl": "https://picsum.photos/seed/temple2/400/300"
+        },
+        {
+            "name": "Ayuthaya Temple",
+            "description": "Ancient temple with architectural mastery, drawing millions of tourists annually from around the globe.",
+            "imageUrl": "https://picsum.photos/seed/temple3/400/300"
+        }
+    ],
+    "countries": [
+        {
+            "name": "Santorini, Greece",
+            "description": "Stunning island destination with white-washed buildings, blue domes, and breathtaking Aegean Sea views.",
+            "imageUrl": "https://picsum.photos/seed/country1/400/300"
+        },
+        {
+            "name": "Mediterranean Coast",
+            "description": "Sunny Mediterranean islands with crystal-clear waters and historic cultural landmarks.",
+            "imageUrl": "https://picsum.photos/seed/country2/400/300"
+        },
+        {
+            "name": "Dubai, UAE",
+            "description": "Modern oasis in the desert with luxurious skyscrapers and luxurious lifestyle.",
+            "imageUrl": "https://picsum.photos/seed/country3/400/300"
+        }
+    ]
+}
